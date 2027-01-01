@@ -16,7 +16,7 @@ A responsive, single-admin LINK application launcher built with Next.js. It uses
 4. Run `npm run dev` and open http://localhost:3000.
 
 ## Dependency security update
-- Next.js and eslint-config-next are both pinned to 15.2.8.
+- Next.js and eslint-config-next are both pinned to 15.5.31.
 - This project archive does not include a package-lock.json. Vercel will resolve dependencies from package.json during installation.
 
 ## Deploy with GitHub and Vercel
