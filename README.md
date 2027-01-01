@@ -15,6 +15,10 @@ A responsive, single-admin LINK application launcher built with Next.js. It uses
 3. Copy `.env.example` to `.env.local` and set all three values.
 4. Run `npm run dev` and open http://localhost:3000.
 
+## Dependency security update
+- Next.js and eslint-config-next are both pinned to 15.2.8.
+- This project archive does not include a package-lock.json. Vercel will resolve dependencies from package.json during installation.
+
 ## Deploy with GitHub and Vercel
 1. Create a new GitHub repository named `LINK-Dashboard` (or `LINK-DASHBOARD`).
 2. Upload/push the contents of this folder to the repository root.
